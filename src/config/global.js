@@ -224,13 +224,120 @@ export default {
   },
   glosario: [
     {
-      termino: 'Término',
-      significado: 'Definición',
+      termino: 'Adaptación',
+      significado:
+        'proceso mediante el cual los conejos se ajustan progresivamente a las condiciones ambientales, alimentarias, sanitarias, de alojamiento y manejo de la nueva unidad productiva.',
+    },
+    {
+      termino: 'Adaptación comportamental',
+      significado:
+        'proceso mediante el cual el animal modifica su respuesta frente al nuevo ambiente, las instalaciones, el manejo y la presencia de personas, y alcanza estabilidad conductual.',
+    },
+    {
+      termino: 'Condición corporal',
+      significado:
+        'valoración del estado físico del animal a partir de sus reservas corporales, utilizada para apoyar la evaluación de su estado nutricional y su condición general.',
+    },
+    {
+      termino: 'Cuarentena',
+      significado:
+        'medida sanitaria en la que los animales de nuevo ingreso permanecen separados y bajo seguimiento para identificar riesgos o alteraciones antes de incorporarlos al sistema productivo.',
+    },
+    {
+      termino: 'Desembarque',
+      significado:
+        'procedimiento para retirar a los animales del medio de transporte y conducirlos al área de recepción, reduciendo golpes, caídas, miedo y manipulación innecesaria.',
+    },
+    {
+      termino: 'Identificación animal',
+      significado:
+        'sistema utilizado para reconocer individualmente o por lote a los conejos y relacionarlos con sus registros sanitarios, reproductivos y productivos.',
+    },
+    {
+      termino: 'Matriz de ubicación',
+      significado:
+        'registro que relaciona el código individual de cada animal con el área, el módulo, el alojamiento y la fecha de cada movimiento.',
+    },
+    {
+      termino: 'Novedad sanitaria',
+      significado:
+        'alteración identificada en el estado de salud del animal que requiere registro, seguimiento, valoración o intervención según su importancia.',
+    },
+    {
+      termino: 'Pie de cría',
+      significado:
+        'conjunto de conejos seleccionados por sus características sanitarias, reproductivas, productivas y genéticas para conformar o fortalecer el grupo reproductor.',
+    },
+    {
+      termino: 'Procedencia',
+      significado:
+        'información sobre el origen del animal, como el predio, criadero o proveedor, necesaria para establecer su trazabilidad.',
+    },
+    {
+      termino: 'Recepción',
+      significado:
+        'conjunto de procedimientos realizados al ingreso de los animales para verificar su identidad, procedencia, estado general, documentación y condiciones de llegada.',
+    },
+    {
+      termino: 'Selección',
+      significado:
+        'proceso para identificar y elegir animales con características deseables para la reproducción, considerando su sanidad, condición corporal, características reproductivas, origen y potencial productivo.',
+    },
+    {
+      termino: 'Transporte animal',
+      significado:
+        'movilización de los conejos desde su lugar de origen hasta la unidad productiva, con medidas que reducen riesgos, lesiones, estrés y afectaciones al bienestar.',
+    },
+    {
+      termino: 'Trazabilidad',
+      significado:
+        'capacidad de identificar y seguir a un animal o lote durante las diferentes etapas de permanencia y manejo dentro de la unidad productiva.',
     },
   ],
   referencias: [
     {
-      referencia: '',
+      referencia:
+        'Congreso de Colombia. (1989). Ley 84 de 1989, por la cual se adopta el Estatuto Nacional de Protección de los Animales y se crean unas contravenciones y se regula lo referente a su procedimiento y competencia. Diario Oficial.',
+      link: '',
+    },
+    {
+      referencia:
+        'Congreso de Colombia. (2016). Ley 1774 de 2016, por medio de la cual se modifican el Código Civil, la Ley 84 de 1989, el Código Penal, el Código de Procedimiento Penal y se dictan otras disposiciones. Diario Oficial.',
+      link: '',
+    },
+    {
+      referencia:
+        'Instituto Colombiano Agropecuario. (s. f.). Metodología para evaluar bienestar animal en conejos (versión 2.0).',
+      link: '',
+    },
+    {
+      referencia:
+        'Instituto Colombiano Agropecuario. (2021). Resolución 90464 de 2021, por medio de la cual se establece el Registro Sanitario de Predio Pecuario (RSPP) y se dictan otras disposiciones.',
+      link: '',
+    },
+    {
+      referencia:
+        'Instituto Colombiano Agropecuario. (2023). Resolución 12486 de 2023, por la cual se establecen los requisitos y el procedimiento para obtener el Registro Sanitario de Predio Pecuario de las especies cuyícola y cunícola.',
+      link: '',
+    },
+    {
+      referencia:
+        'Lebas, F., Coudert, P., Rouvier, R. y de Rochambeau, H. (1986). The rabbit: Husbandry, health and production. Organización de las Naciones Unidas para la Alimentación y la Agricultura.',
+      link: '',
+    },
+    {
+      referencia:
+        'Ministerio de Agricultura y Desarrollo Rural. (2022). Resolución 000205 de 2022, por la cual se adopta el Manual de condiciones de bienestar animal en la producción de conejos y/o cuyes en el sector agropecuario.',
+      link: '',
+    },
+    {
+      referencia:
+        'Ministerio de Transporte e Instituto Colombiano Agropecuario. (2022). Resolución 20223040006915 de 2022, por la cual se adopta el manual de procedimientos para el transporte, manejo y movilización de animales en pie.',
+      link: '',
+    },
+    {
+      referencia:
+        'Ministerio de Transporte e Instituto Colombiano Agropecuario. (2026). Resolución 20263040030395 de 2026, por la cual se actualiza el manual de procedimientos para la movilización y manejo de animales en pie.',
       link: '',
     },
   ],
@@ -240,13 +347,9 @@ export default {
       autores: [
         {
           nombre: 'Claudia Johanna Gómez Pérez',
-          cargo: 'Líder del Ecosistema',
+          cargo:
+            'Profesional 06 - Responsable Ecosistema Virtual de Recursos Educativos Digitales',
           centro: 'Centro Agroturístico - Regional Santander',
-        },
-        {
-          nombre: 'Olga Constanza Bermúdez',
-          cargo: 'Responsable de línea de producción Huila',
-          centro: 'Dirección General',
         },
       ],
     },
@@ -254,9 +357,16 @@ export default {
       titulo: 'CONTENIDO INSTRUCCIONAL',
       autores: [
         {
-          nombre: '',
-          cargo: '',
-          centro: 'Centro XYZ - Regional XYZ',
+          nombre: 'Paola Andrea Tello Zambrano',
+          cargo: 'Experta temática',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
+        },
+        {
+          nombre: 'Paula Marcela Vidal Quintero',
+          cargo: 'Evaluadora instruccional',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
       ],
     },
@@ -264,20 +374,50 @@ export default {
       titulo: 'DISEÑO Y DESARROLLO DE RECURSOS EDUCATIVOS DIGITALES',
       autores: [
         {
-          nombre: '',
+          nombre: 'Juan José Calderón Gutiérrez',
           cargo: 'Diseñador de contenidos digitales',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
         {
-          nombre: '',
+          nombre: 'Cristian Fernando Martinez Sánchez',
           cargo: 'Desarrollador <i>full stack</i>',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
         {
-          nombre: '',
-          cargo: '',
+          nombre: 'Alejandro Delgado Acosta',
+          cargo: 'Intérprete lenguaje de señas',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
+        },
+        {
+          nombre: 'Cristhian Giovanni Gordillo Segura',
+          cargo: 'Intérprete lenguaje de señas',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
+        },
+        {
+          nombre: 'Juan Pablo Rojas Polania',
+          cargo: 'Animador y productor multimedia',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
+        },
+        {
+          nombre: 'Carlos Eduardo Garavito Parada',
+          cargo: 'Animador y productor multimedia',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
+        },
+        {
+          nombre: 'María Carolina Tamayo López',
+          cargo: 'Locución',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
+        },
+        {
+          nombre: 'German Acosta Ramos',
+          cargo: 'Locución',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
@@ -287,13 +427,25 @@ export default {
       titulo: 'VALIDACIÓN RECURSO EDUCATIVO DIGITAL',
       autores: [
         {
-          nombre: '',
+          nombre: 'Aixa Natalia Sendoya Fernández',
           cargo: 'Validador de recursos educativos digitales',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
         {
-          nombre: '',
+          nombre: 'Ricardo Oliveros Zambrano ',
+          cargo: 'Validador de recursos educativos digitales',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
+        },
+        {
+          nombre: 'Anyerson Wilfredo Pizo Ossa',
+          cargo: 'Evaluador para contenidos inclusivos y accesibles',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
+        },
+        {
+          nombre: 'Daniel Ricardo Mutis Gómez',
           cargo: 'Evaluador para contenidos inclusivos y accesibles',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
